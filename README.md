@@ -7,3 +7,4 @@ Each lab has its own folder with the exercise sheet, the data, the solution note
 |---|---|
 | [`lab02`](lab02/) | Data preparation: missing data, imputation, feature selection and generation |
 | [`lab03`](lab03/) | Principal Components Analysis (PCA): superheroes, MNIST, MovieLens |
+| [`lab04`](lab04/) | k-Means clustering: hand calculation, balls, moons, circles, MovieLens |

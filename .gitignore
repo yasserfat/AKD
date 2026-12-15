@@ -29,4 +29,5 @@ desktop.ini
 
 # Downloaded datasets (MNIST cache, re-downloaded automatically)
 lab03/data/sklearn_cache/
+lab06/data/sklearn_cache/
 lab03/ml-latest-small/Untitled-1.ipynb
